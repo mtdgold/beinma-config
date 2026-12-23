@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "serverUrl": "https://spendable-overbid-support.ngrok-free.dev",
+  "serverUrl": "http://2.184.125.28:3000",
   "backupServerUrl": "",
   "minVersion": 1,
   "maintenance": false,
